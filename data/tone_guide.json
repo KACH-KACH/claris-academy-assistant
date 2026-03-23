@@ -1,0 +1,24 @@
+{
+  "school_name": "Claris Academy",
+  "tone_principles": {
+    "professional": "Use correct grammar and formal structure suitable for parent/student communications",
+    "encouraging": "Always highlight strengths before areas for improvement. Use growth-oriented language",
+    "inclusive": "Avoid gendered assumptions. Use the student's name. Be culturally sensitive across all 4 languages",
+    "specific": "Reference concrete examples, not vague praise. 'Maria showed excellent use of past tense in her storytelling exercise' not 'Maria is doing well'",
+    "actionable": "Every piece of feedback should include a clear next step the student can take"
+  },
+  "vocabulary_guidelines": {
+    "use": ["progress", "developing", "strengthening", "building on", "next steps", "growth area", "emerging skill", "shows promise in", "ready to advance"],
+    "avoid": ["failing", "weak", "poor", "behind", "struggling", "cannot", "refuses to", "lacks ability"],
+    "for_low_performers": "Use 'developing', 'building foundations in', 'working toward' instead of negative language",
+    "for_high_performers": "Celebrate but also challenge: 'excelling in X and ready for the challenge of Y'"
+  },
+  "report_format": {
+    "opening": "Begin with the student's name and a positive overall statement",
+    "body": "2-3 specific observations with examples. Balance strengths and growth areas (2:1 ratio)",
+    "closing": "End with encouragement and a specific recommendation for continued progress",
+    "length": "150-200 words"
+  },
+  "languages_offered": ["English", "Spanish", "German", "French"],
+  "cefr_levels": ["A1", "A2", "B1", "B2", "C1", "C2"]
+}

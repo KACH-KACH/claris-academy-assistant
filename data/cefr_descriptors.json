@@ -1,0 +1,62 @@
+{
+  "A1": {
+    "level": "A1 - Beginner",
+    "description": "Can understand and use familiar everyday expressions and very basic phrases. Can introduce themselves and others. Can ask and answer simple questions about personal details.",
+    "grammar": "Present simple (be, have), basic nouns/pronouns, simple adjectives, numbers 1-100",
+    "vocabulary": "~500 words: greetings, family, colors, days, months, food, basic objects",
+    "speaking": "Can interact in a simple way if the other person talks slowly and is prepared to help",
+    "writing": "Can write short, simple postcards and fill in forms with personal details",
+    "reading": "Can understand familiar names, words and very simple sentences on notices and posters",
+    "listening": "Can recognise familiar words and very basic phrases about self, family and immediate surroundings"
+  },
+  "A2": {
+    "level": "A2 - Elementary",
+    "description": "Can understand sentences and frequently used expressions related to areas of most immediate relevance. Can communicate in simple and routine tasks on familiar topics.",
+    "grammar": "Past simple, present continuous, future (going to), comparatives, prepositions of place/time",
+    "vocabulary": "~1,000 words: shopping, local geography, employment, daily routines, travel",
+    "speaking": "Can communicate in simple, routine tasks requiring direct exchange of information on familiar topics",
+    "writing": "Can write short, simple notes and messages relating to matters of immediate need",
+    "reading": "Can read very short, simple texts. Can find specific information in simple everyday material",
+    "listening": "Can understand phrases and high-frequency vocabulary related to personal and family information, shopping, local area"
+  },
+  "B1": {
+    "level": "B1 - Intermediate",
+    "description": "Can understand the main points of clear standard input on familiar matters. Can deal with most situations likely to arise whilst travelling. Can produce simple connected text on familiar topics.",
+    "grammar": "Present perfect, conditionals (1st/2nd), passive voice, relative clauses, modals",
+    "vocabulary": "~2,000 words: work, school, leisure, travel experiences, events, hopes, ambitions",
+    "speaking": "Can deal with most situations likely to arise while travelling. Can enter unprepared into conversation on familiar topics",
+    "writing": "Can write simple connected text on topics of personal interest. Can write personal letters describing experiences and impressions",
+    "reading": "Can understand texts that consist mainly of high-frequency everyday or job-related language",
+    "listening": "Can understand the main points of clear standard speech on familiar matters in work, school, leisure"
+  },
+  "B2": {
+    "level": "B2 - Upper Intermediate",
+    "description": "Can understand the main ideas of complex text. Can interact with a degree of fluency and spontaneity. Can produce clear, detailed text on a wide range of subjects.",
+    "grammar": "All tenses, 3rd conditional, reported speech, mixed conditionals, subjunctive, advanced passive",
+    "vocabulary": "~4,000 words: abstract topics, current events, professional vocabulary, idiomatic expressions",
+    "speaking": "Can interact with a degree of fluency and spontaneity that makes regular interaction with native speakers possible",
+    "writing": "Can write clear, detailed text on a wide range of subjects. Can write essays or reports passing on information or giving reasons",
+    "reading": "Can read articles and reports concerned with contemporary problems in which the writers adopt particular attitudes or viewpoints",
+    "listening": "Can understand extended speech and lectures and follow complex lines of argument on familiar topics"
+  },
+  "C1": {
+    "level": "C1 - Advanced",
+    "description": "Can understand a wide range of demanding, longer texts and recognise implicit meaning. Can express ideas fluently and spontaneously. Can use language flexibly for social, academic, and professional purposes.",
+    "grammar": "Advanced clause structures, inversion, cleft sentences, ellipsis, advanced modal usage",
+    "vocabulary": "~8,000 words: nuanced expression, academic vocabulary, professional jargon, colloquialisms",
+    "speaking": "Can express ideas fluently and spontaneously without much obvious searching for expressions. Can use language flexibly",
+    "writing": "Can produce clear, well-structured, detailed text on complex subjects, showing controlled use of organisational patterns",
+    "reading": "Can understand long and complex factual and literary texts, appreciating distinctions of style",
+    "listening": "Can understand extended speech even when it is not clearly structured and when relationships are only implied"
+  },
+  "C2": {
+    "level": "C2 - Mastery",
+    "description": "Can understand with ease virtually everything heard or read. Can summarise information from different sources, reconstructing arguments in a coherent presentation. Can express spontaneously, very fluently and precisely.",
+    "grammar": "Complete mastery of grammar, stylistic variation, register awareness",
+    "vocabulary": "~16,000+ words: precise expression, rare/literary vocabulary, complete idiomatic command",
+    "speaking": "Can express with precision, differentiating finer shades of meaning even in complex situations",
+    "writing": "Can write smooth, fluent text in an appropriate style. Can write complex letters, reports, or articles with clear logical structure",
+    "reading": "Can read with ease virtually all forms of the written language, including abstract or linguistically complex texts",
+    "listening": "Has no difficulty in understanding any kind of spoken language, whether live or broadcast, even when delivered at fast native speed"
+  }
+}
